@@ -18,5 +18,5 @@ Hi, I'm Desmond, a graphic designer specializing in:
 - Posters
 - Social media visuals
 - Illustration
-
----
+- Birthday Cards
+- Invitations 
