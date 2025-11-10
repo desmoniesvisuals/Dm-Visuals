@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DM Visuals — Graphic Design Portfolio</title>
+  <meta name="description" content="DM Visuals — Portfolio of graphic design work by Desmond." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">DM Visuals</a>
+      <nav class="nav">
+        <a href="#portfolio">Portfolio</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>DM Visuals</h1>
+          <p class="tagline">Graphic design — posters, branding, social visuals & illustration.</p>
+          <p>Curated portfolio showing selected works. Click any image to view larger.</p>
+          <div class="hero-cta">
+            <a class="btn" href="#portfolio">View Portfolio</a>
+            <a class="btn ghost" href="#contact">Hire / Contact</a>
+          </div>
+        </div>
+        <div class="hero-preview">
+          <div class="preview-grid">
+            <!-- Replace these with your own images (put files in /images) -->
+            <img src="images/preview1.jpg" alt="Preview 1" />
+            <img src="images/preview2.jpg" alt="Preview 2" />
+            <img src="images/preview3.jpg" alt="Preview 3" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="portfolio">
+      <div class="container">
+        <h2>Portfolio</h2>
+        <p class="section-sub">Filter by category and click a design to open it.</p>
+
+        <div class="filters" role="tablist" aria-label="Filter projects">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="branding">Branding</button>
+          <button class="filter" data-filter="posters">Posters</button>
+          <button class="filter" data-filter="social">Social</button>
+          <button class="filter" data-filter="illustration">Illustration</button>
+        </div>
+
+        <div id="gallery" class="gallery-grid" aria-live="polite">
+          <!-- Example items. Duplicate and change data attributes for each project -->
+          <figure class="gallery-item" data-category="branding">
+            <img src="images/sample1.jpg" alt="Brand identity sample" />
+            <figcaption>
+              <strong>Brand Identity — Kola Cafe</strong>
+              <span class="meta">Branding • 2025</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="posters">
+            <img src="images/sample2.jpg" alt="Event poster" />
+            <figcaption>
+              <strong>Event Poster — Night Market</strong>
+              <span class="meta">Poster • 2024</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="social">
+            <img src="images/sample3.jpg" alt="Instagram social post" />
+            <figcaption>
+              <strong>Social Campaign — Save Water</strong>
+              <span class="meta">Social • 2025</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="illustration">
+            <img src="images/sample4.jpg" alt="Illustration" />
+            <figcaption>
+              <strong>Illustration — Dreamscape</strong>
+              <span class="meta">Illustration • 2023</span>
+            </figcaption>
+          </figure>
+
+          <!-- add more items as needed -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+      <div class="container about-inner">
+        <div class="about-text">
+          <h2>About</h2>
+          <p>Hi — I'm Desmond, the creative behind DM Visuals. I make brand identities, posters, and social visuals that communicate clearly and look sharp. I use Adobe Illustrator, Photoshop, and Affinity Designer.</p>
+          <ul class="skills">
+            <li>Branding</li>
+            <li>Poster Design</li>
+            <li>Social Media Graphics</li>
+            <li>Vector Illustration</li>
+          </ul>
+        </div>
+        <div class="about-image">
+          <img src="images/about-me.jpg" alt="Desmond / DM Visuals" />
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>If you'd like to work together or commission a design, send an email or reach me on social media.</p>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Email</h3>
+            <p><a href="mailto:yourname@example.com">yourname@example.com</a></p>
+          </div>
+
+          <div class="contact-card">
+            <h3>Social</h3>
+            <p>
+              <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a><br />
+              <a href="https://dribbble.com" target="_blank" rel="noopener">Dribbble</a>
+            </p>
+          </div>
+
+          <div class="contact-card">
+            <h3>Quick message</h3>
+            <form id="contactForm" action="mailto:yourname@example.com" method="get" target="_blank">
+              <label>
+                <input name="subject" placeholder="Subject" />
+              </label>
+              <label>
+                <textarea name="body" placeholder="Message"></textarea>
+              </label>
+              <button class="btn" type="submit">Send</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> DM Visuals — Designed by Desmond</p>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Image preview">
+    <button class="lightbox-close" aria-label="Close">✕</button>
+    <img class="lightbox-img" src="" alt="" />
+    <div class="lightbox-caption"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
